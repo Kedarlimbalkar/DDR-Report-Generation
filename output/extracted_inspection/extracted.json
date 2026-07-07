@@ -1,0 +1,295 @@
+{
+  "source_file": "../input/inspection_report.pdf",
+  "num_pages": 23,
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Inspection Form \n \nComplete \n \nScore \n85.71% \nFlagged items \n1 Actions \n0 \n \nCustomer Name \nMobile: \nEmail: \n \n \nAddress: \n \n \nProperty Age (In years): \nFloors: \n11 \n \nPrevious Structural audit done \n \nNo \n \nPrevious Repair work done \n \nNo \nInspection Date and Time: \n27.09.2022 14:28 IST \nInspected By: \nKrushna & Mahesh \n \nProperty Type: \n \nFlat",
+      "images": [
+        "../output\\extracted_inspection\\images\\page1_img1.png"
+      ]
+    },
+    {
+      "page_number": 2,
+      "text": "Checklists / Inspection Checklists \n \nChecklist: \n \n \n \nFlagged items \n1 flagged \nWC \n \nExternal wall",
+      "images": [
+        "../output\\extracted_inspection\\images\\page2_img1.png"
+      ]
+    },
+    {
+      "page_number": 3,
+      "text": "Impacted Areas/Rooms \nHall, Bedroom, Kitchen, Master \nBedroom, Parking Area, \nCommon bathroom \n \n \n \nImpacted Area \nImpacted Area 1 \n \nNegative side Description \nHall Skirting level Dampness \nNegative side photographs \n \nPhoto 1 \nPhoto 2 \nPhoto 3 \nPhoto 4 \nPhoto 5 \nPhoto 6 \n \nPhoto 7 \n \nPositive side Description \nCommon Bathroom tile \nhollowness \n \nPositive side photographs \n \nPhoto 8 \nPhoto 9 \nPhoto 10 \nPhoto 11 \n \nImpacted Area 2 \n \nNegative side Description \nBedroom Skirting level \nDampness \nNegative side photographs \n \n \nSite Details",
+      "images": [
+        "../output\\extracted_inspection\\images\\page3_img1.png",
+        "../output\\extracted_inspection\\images\\page3_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img5.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img6.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img7.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img8.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img9.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img10.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img11.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img12.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img13.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img14.jpeg",
+        "../output\\extracted_inspection\\images\\page3_img15.jpeg"
+      ]
+    },
+    {
+      "page_number": 4,
+      "text": "Positive side Description \nCommon Bathroom tile \nhollowness \nPositive side photographs \n \nPhoto 15 \nPhoto 16 \nPhoto 17 \nPhoto 18 \nPhoto 19 \n \nImpacted Area 3 \n \n \nNegative side Description \nMaster bedroom Skirting level \nDampness \nNegative side photographs \n \nPhoto 20 \nPhoto 21 \nPhoto 22 \nPhoto 23 \nPhoto 24 \nPhoto 25 \n \nPositive side Description \nMB Bathroom tile hollowness \n \n \nPositive side photographs \n \nPhoto 26 \nPhoto 27 \nPhoto 28 \nPhoto 29 \nPhoto 30 \n \nImpacted Area 4 \n \nNegative side Description \nKitchen Skirting level \nDampness \nNegative side photographs \n \nPhoto 31 \nPhoto 32",
+      "images": [
+        "../output\\extracted_inspection\\images\\page4_img1.png",
+        "../output\\extracted_inspection\\images\\page4_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img5.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img6.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img7.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img8.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img9.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img10.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img11.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img12.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img13.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img14.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img15.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img16.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img17.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img18.jpeg",
+        "../output\\extracted_inspection\\images\\page4_img19.jpeg"
+      ]
+    },
+    {
+      "page_number": 5,
+      "text": "Positive side Description \nMaster bedroom bathroom \nPositive side photographs \n \nPhoto 33 \nPhoto 34 \nPhoto 35 \nPhoto 36 \nPhoto 37 \n \nImpacted Area 5 \n \nNegative side Description \nMaster bedroom wall damness \nNegative side photographs \n \nPhoto 38 \nPhoto 39 \nPhoto 40 \nPhoto 41 \n \nPositive side Description \nExternal wall crack and Duct \nIssue \n \nPositive side photographs \n \nPhoto 42 \nPhoto 43 \nPhoto 44 \nPhoto 45 \nPhoto 46 \nPhoto 47 \n \nPhoto 48 \n \nImpacted Area 6 \n \nNegative side Description \nParking Area seepage \nNegative side photographs",
+      "images": [
+        "../output\\extracted_inspection\\images\\page5_img1.png",
+        "../output\\extracted_inspection\\images\\page5_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img5.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img6.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img7.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img8.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img9.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img10.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img11.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img12.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img13.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img14.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img15.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img16.jpeg",
+        "../output\\extracted_inspection\\images\\page5_img17.jpeg"
+      ]
+    },
+    {
+      "page_number": 6,
+      "text": "Photo 49 \nPhoto 50 \nPhoto 51 \nPhoto 52 \n \n \nPositive side Description \nCommon Bathroom tile \nhollowness and plumbing issue \n \n \n \nPositive side photographs \n \nPhoto 53 \nPhoto 54 \nPhoto 55 \nPhoto 56 \nPhoto 57 \n \nImpacted Area 7 \n \n \nNegative side Description \nCommon Bathroom Ceiling \nDampness \n \nNegative side photographs \n \n \n \n \n \n \nPhoto 58 \noutlet Leakage \n \n \nPositive side Description \nFlat no 203 tile joint open and \n \nPositive side photographs \n \nPhoto 59 \nPhoto 60 \nPhoto 61 \nPhoto 62 \nPhoto 63 \nPhoto 64",
+      "images": [
+        "../output\\extracted_inspection\\images\\page6_img1.png",
+        "../output\\extracted_inspection\\images\\page6_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img5.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img6.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img7.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img8.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img9.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img10.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img11.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img12.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img13.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img14.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img15.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img16.jpeg",
+        "../output\\extracted_inspection\\images\\page6_img17.jpeg"
+      ]
+    },
+    {
+      "page_number": 7,
+      "text": "Inspection Checklists \n1 flagged, 84.21% \n \n \n \nCondition of leakage at adjacent walls \nCondition of leakage below WC \n \n \nLeakage during: \nAll time \n \nLeakage due to concealed plumbing \n \nYes \n \nLeakage due to damage in Nahani trap/Brickbat coba under \ntile flooring \n \n  \nYes \n \n \n \n \nPositive Side Inputs For WC \n100% \n \n \nGaps/Blackish dirt Observed in tile joints \n \nYes \n \nGaps around Nahani Trap Joints \n \nYes \n \nTiles Broken/Loosed anywhere \n \nNo \nLoose Plumbing joints/rust around joints and edges (Flush \n  \nYes \n \n  Tank/shower/angle cock/bibcock, washbasin, etc) \n \n \nType of tile \nNegative Side Inputs For External Wall \n75% \n \nCondition of leakage at interior side \n \n \nLeakage during: \n \nAll time \n \nLeakage due to concealed plumbing \n \nYes \n \nInternal WC/Bath/Balcony leakage observed \n \nYes \n \nPositive Side Inputs for External Wall \n100% \n \n \nExisting type of paint and manufacturer \n \nNot sure \nStuctural Condition of RCC Members \n100%\n \nChecklists \n1 flagged, 84.21% \n \nModerate \n \nChecklist: \nWC \n \nExternal wall",
+      "images": [
+        "../output\\extracted_inspection\\images\\page7_img1.png"
+      ]
+    },
+    {
+      "page_number": 8,
+      "text": "Condition of cracks observed on RCC Column and Beam \nModerate \n \nCondition of rust marks observed in RCC Beam and Column \n \nN/A \n \nCondition of corrosion/spalling of concrete/exposed \nreinforcement observed in column/beams/roof slab ceiling \n \n  \nN/A \n \n \n \n \nExpansion joints condition if any \n  \nN/A \n \nCondition of External wall \n100% \n \n \nAre there any major or minor cracks observed over external \nsurface? \n \n  \nModerate \n \n \n \n \nAre the sealants applied on the window frame joints intact? \n  \nN/A \n \nCondition of wall mounted AC Frames, holes, drain pipes over \nthe wall. \n \nAre the external plumbing pipes cracked and leaked? If yes its \ncondition. \n \nAre the openings around the pipes in external wall properly \ngrouted? If not its condition. \n \nCondition of any vegetation growth, dish antennas fixed on \nparapet wall observed? \n  \nN/A \n \n \n \n  \nModerate \n \n \n \n  \nN/A \n \n \n \n  \nN/A \n \n \n \n \nCondition of Adhesion of old paint \n100% \n \n \nChalking and flaking in paint film. \nN/A \nAlgae fungus and Moss observed on external wall? \n \nModerate \n \nBird droppings condition observed on external wall and Chajja \nN/A \n \nCondition of corrosion on metal rods and MS window grills \n \nN/A \n  Substrate condition of Plaster \n \n \nPatchwork plaster required? if yes its condition? \nN/A \n \nEntire replaster required? if yes its condition? \n \nN/A \nCondition of separation cracks observed at beam-column \n  \nN/A \n \n  junction \n \n \nCondition of leakage observed from overhead water tank \nN/A",
+      "images": [
+        "../output\\extracted_inspection\\images\\page8_img1.png"
+      ]
+    },
+    {
+      "page_number": 9,
+      "text": "Loose plaster/hollow sond on external surfaces?if observed, \nN/A",
+      "images": [
+        "../output\\extracted_inspection\\images\\page9_img1.jpeg",
+        "../output\\extracted_inspection\\images\\page9_img2.png"
+      ]
+    },
+    {
+      "page_number": 10,
+      "text": "SUMMARY TABLE \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPoint \nNo \nImpacted area (-ve side) \nPoint \nNo \nExposed area (+ve side) \n1 \nObserved dampness at the skirting level \nof Hall of Flat No. 103 \n \n1.1 \n \nObserved gaps between the tile joints of \nCommon Bathroom of Flat No. 103 \n \n2 \nObserved dampness at the skirting level \nof the Common Bedroom of Flat No. 103 \n \n \n2.1 \nObserved gaps between the tile joints of \nCommon Bathroom of Flat No. 103 \n \n3 \nObserved dampness at the skirting level \nof Master Bedroom of Flat No. 103 \n \n3.1 \nObserved gaps between the tile joints of Master \nBedroom Bathroom of Flat No. 103 \n \n4 \nObserved dampness at the skirting level \nof Kitchen of Flat No. 103 \n \n4.1 \nObserved gaps between the tile joints of Master \nBedroom Bathroom of Flat No. 103 \n \n5 \nObserved dampness & efflorescence on \nthe wall surface of Master Bedroom of \nFlat No. 103 \n \n5.1 \nObserved cracks on the External wall of building \nnear Master Bedroom of Flat No. 103 \n \n6 \nObserved leakage at the Parking ceiling \nbelow Flat No. 103 \n \n6.1 \nObserved plumbing issue & gaps between the \ntile joints of Common Bathroom of Flat No. 103 \n \n7 \nObserved mild dampness at the ceiling of \nCommon Bathroom of Flat No. 103 \n \n7.1 \nObserved gap between tile joints of Common & \nMaster Bedroom Bathrooms of Flat No. 203.",
+      "images": [
+        "../output\\extracted_inspection\\images\\page10_img1.png"
+      ]
+    },
+    {
+      "page_number": 11,
+      "text": "Appendix \n \n \nPhoto 1 \nPhoto 2 \n \nPhoto 3 \nPhoto 4 \n \nPhoto 5 \nPhoto 6",
+      "images": [
+        "../output\\extracted_inspection\\images\\page11_img1.png",
+        "../output\\extracted_inspection\\images\\page11_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page11_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page11_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page11_img5.jpeg",
+        "../output\\extracted_inspection\\images\\page11_img6.jpeg",
+        "../output\\extracted_inspection\\images\\page11_img7.jpeg"
+      ]
+    },
+    {
+      "page_number": 12,
+      "text": "Photo 7 \nPhoto 8 \n \nPhoto 9 \nPhoto 10 \n \nPhoto 11 \nPhoto 12 \n \nPhoto 13 \nPhoto 14",
+      "images": [
+        "../output\\extracted_inspection\\images\\page12_img1.png",
+        "../output\\extracted_inspection\\images\\page12_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page12_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page12_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page12_img5.jpeg",
+        "../output\\extracted_inspection\\images\\page12_img6.jpeg",
+        "../output\\extracted_inspection\\images\\page12_img7.jpeg"
+      ]
+    },
+    {
+      "page_number": 13,
+      "text": "Photo 15 \nPhoto 16 \n \nPhoto 17 \nPhoto 18 \n \nPhoto 19 \nPhoto 20",
+      "images": [
+        "../output\\extracted_inspection\\images\\page13_img1.png",
+        "../output\\extracted_inspection\\images\\page13_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page13_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page13_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page13_img5.jpeg",
+        "../output\\extracted_inspection\\images\\page13_img6.jpeg",
+        "../output\\extracted_inspection\\images\\page13_img7.jpeg",
+        "../output\\extracted_inspection\\images\\page13_img8.jpeg"
+      ]
+    },
+    {
+      "page_number": 14,
+      "text": "Photo 21 \nPhoto 22 \n \nPhoto 23 \nPhoto 24 \n \nPhoto 25 \nPhoto 26",
+      "images": [
+        "../output\\extracted_inspection\\images\\page14_img1.png",
+        "../output\\extracted_inspection\\images\\page14_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page14_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page14_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page14_img5.jpeg"
+      ]
+    },
+    {
+      "page_number": 15,
+      "text": "Photo 27 \nPhoto 28 \n \nPhoto 29 \nPhoto 30",
+      "images": [
+        "../output\\extracted_inspection\\images\\page15_img1.png",
+        "../output\\extracted_inspection\\images\\page15_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page15_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page15_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page15_img5.jpeg",
+        "../output\\extracted_inspection\\images\\page15_img6.jpeg",
+        "../output\\extracted_inspection\\images\\page15_img7.jpeg"
+      ]
+    },
+    {
+      "page_number": 16,
+      "text": "Photo 31 \nPhoto 32 \n \nPhoto 33 \nPhoto 34",
+      "images": [
+        "../output\\extracted_inspection\\images\\page16_img1.png",
+        "../output\\extracted_inspection\\images\\page16_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page16_img3.jpeg"
+      ]
+    },
+    {
+      "page_number": 17,
+      "text": "Photo 35 \nPhoto 36 \n \nPhoto 37 \nPhoto 38",
+      "images": [
+        "../output\\extracted_inspection\\images\\page17_img1.png",
+        "../output\\extracted_inspection\\images\\page17_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page17_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page17_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page17_img5.jpeg",
+        "../output\\extracted_inspection\\images\\page17_img6.jpeg",
+        "../output\\extracted_inspection\\images\\page17_img7.jpeg"
+      ]
+    },
+    {
+      "page_number": 18,
+      "text": "Photo 39 \nPhoto 40 \n \nPhoto 41 \nPhoto 42",
+      "images": [
+        "../output\\extracted_inspection\\images\\page18_img1.png",
+        "../output\\extracted_inspection\\images\\page18_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page18_img3.jpeg"
+      ]
+    },
+    {
+      "page_number": 19,
+      "text": "Photo 43 \nPhoto 44 \n \nPhoto 45 \nPhoto 46",
+      "images": [
+        "../output\\extracted_inspection\\images\\page19_img1.png",
+        "../output\\extracted_inspection\\images\\page19_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page19_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page19_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page19_img5.jpeg",
+        "../output\\extracted_inspection\\images\\page19_img6.jpeg",
+        "../output\\extracted_inspection\\images\\page19_img7.jpeg"
+      ]
+    },
+    {
+      "page_number": 20,
+      "text": "Photo 47 \nPhoto 48 \n \nPhoto 49 \nPhoto 50",
+      "images": [
+        "../output\\extracted_inspection\\images\\page20_img1.png",
+        "../output\\extracted_inspection\\images\\page20_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page20_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page20_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page20_img5.jpeg",
+        "../output\\extracted_inspection\\images\\page20_img6.jpeg",
+        "../output\\extracted_inspection\\images\\page20_img7.jpeg"
+      ]
+    },
+    {
+      "page_number": 21,
+      "text": "Photo 51 \nPhoto 52 \n \nPhoto 53 \nPhoto 54",
+      "images": [
+        "../output\\extracted_inspection\\images\\page21_img1.png",
+        "../output\\extracted_inspection\\images\\page21_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page21_img3.jpeg"
+      ]
+    },
+    {
+      "page_number": 22,
+      "text": "Photo 55 \nPhoto 56 \n \nPhoto 57 \nPhoto 58",
+      "images": [
+        "../output\\extracted_inspection\\images\\page22_img1.png",
+        "../output\\extracted_inspection\\images\\page22_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page22_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page22_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page22_img5.jpeg",
+        "../output\\extracted_inspection\\images\\page22_img6.jpeg",
+        "../output\\extracted_inspection\\images\\page22_img7.jpeg"
+      ]
+    },
+    {
+      "page_number": 23,
+      "text": "Photo 59 \nPhoto 60 \n \nPhoto 61 \nPhoto 62 \n \nPhoto 63 \nPhoto 64",
+      "images": [
+        "../output\\extracted_inspection\\images\\page23_img1.png",
+        "../output\\extracted_inspection\\images\\page23_img2.jpeg",
+        "../output\\extracted_inspection\\images\\page23_img3.jpeg",
+        "../output\\extracted_inspection\\images\\page23_img4.jpeg",
+        "../output\\extracted_inspection\\images\\page23_img5.jpeg"
+      ]
+    }
+  ]
+}
